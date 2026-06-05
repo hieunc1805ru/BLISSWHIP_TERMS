@@ -14,7 +14,7 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   line-height: 1.6;
   color: #333;
   background-image: url("https://cdn.bitrix24.com/b28854747/landing/3a7/3a70d932689c5015cb7c3aab39e934fb/sky4_1x.png");
@@ -187,9 +187,12 @@ nav ul li a:hover {
 }
 
 .card {
-  border-radius: 16px;
-  padding: 24px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background: lightblue;
+  border-radius:16px;
+  padding:32px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  line-height:1.8;
+  color:#333;
 }
 
 .card h3 {
@@ -234,13 +237,21 @@ footer {
   padding: 18px 0;
   transition: transform 0.35s ease-in-out;
   position: fixed;
+  left: 0;
+  right: 0;
   bottom: 0;
-  width: 100%;
+  width: 100vw;
   z-index: 999;
 }
 
 
+
+.hide-footer {
+  transform: translateY(100%);
+}
+
 footer p {
+
   color: #ff6f00;
   font-size: 20px;
   font-weight: bold;
@@ -468,9 +479,9 @@ body::-webkit-scrollbar {
 
 <header>
   <div class="container header-content">
-   <a href="https://www.theblisswhip.com/"> <div class="logo">
+   <a href="https://www.theblisswhip.com/"><div class="logo">
       <img src="https://cdn.bitrix24.com/b28854747/landing/be7/be7f7bc645afb988ae6132a1aced42ea/logo_1x.png">
-    </div> </a>
+    </div> </a> 
     <nav>
       <ul>
         <li><a href="https://www.theblisswhip.com/">Back to Homepage</a></li>
@@ -482,67 +493,61 @@ body::-webkit-scrollbar {
 <section id="hero">
   <div class="hero-slider"></div>
   <div class="hero-content">
-    <h1>TERMS AND CONDITIONS</h1>
+    <h1>TERMS</h1>
   </div>
 </section>
 
 <section id="products" class="section">
   <div class="container">
-    <h2 style="color: purple">TERMS AND CONDITIONS</h2>
+    <h2 style="color: purple">TERMS</h2>
     <div class="product-cards">
+      
       <div class="card">
-        <h3 style="color: blue">By accessing or using this website, you agree to comply with and be bound by the following Terms and Conditions. Please read them carefully before using our services.</h3>
-        <ul> <b>
-          <li> General Information:
-This website is operated by PHUC THANH VIETNAM JSC under the brand name BLISSWHIP. These Terms apply to all visitors, customers, and users of this website.
-We reserve the right to update or modify these Terms at any time without prior notice. Continued use of the website constitutes acceptance of the updated Terms.</li>
-          <li>Product Use Disclaimer:
+        <h3 style="color:blue; margin-bottom:20px;">Welcome to BlissWhip</h3>
 
-All products sold by BLISSWHIP are intended strictly for culinary and food preparation purposes only.
+        <p>By accessing or using this website, you agree to comply with and be bound by the following Terms of Use. Please read them carefully before using our website.</p>
 
-Our products are not intended for medical use, recreational use, inhalation purposes, or any illegal activities.
+        <h3>1. Website Purpose</h3>
+        <p>The Site is provided for informational and business purposes regarding BlissWhip products, services, and related content.</p>
 
-Customers are responsible for using products according to provided instructions and safety guidelines. BLISSWHIP is not responsible for damages, injuries, or legal issues caused by improper or unauthorized use.</li>
-          <li>Order Acceptance:
+        <h3>2. Intellectual Property Rights</h3>
+        <p>All content on the Site, including but not limited to text, images, graphics, logos, product descriptions, videos, trademarks, and website design, is owned by BlissWhip or its licensors and is protected by applicable intellectual property laws.</p>
+        <p>No content may be copied, reproduced, modified, distributed, displayed, or used without prior written permission.</p>
 
-All orders placed through this website are subject to acceptance and availability.
+        <h3>3. Acceptable Use</h3>
+        <ul>
+          <li>Violate any applicable laws or regulations</li>
+          <li>Access the Site through unauthorized means</li>
+          <li>Interfere with website functionality or security</li>
+          <li>Introduce malicious software or harmful code</li>
+          <li>Copy, scrape, or harvest content or data without authorization</li>
+          <li>Use the Site in any manner that could damage BlissWhip or its users</li>
+        </ul>
 
-We reserve the right to refuse or cancel any order for reasons including but not limited to:
-<br> - Product availability
-<br> - Pricing errors
-<br> - Suspected fraudulent activity
-<br> - Regulatory or shipping restrictions
+        <h3>4. No Professional Advice</h3>
+        <p>Content provided on the Site is for informational purposes only and should not be considered legal, financial, medical, technical, or professional advice.</p>
 
-If an order is canceled after payment has been processed, a full refund will be issued.</li>
-          <li>Pricing and Payment:
+        <h3>5. Disclaimer of Warranties</h3>
+        <p>THE SITE AND ALL CONTENT ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS.</p>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, BLISSWHIP DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, OR STATUTORY.</p>
 
-All prices displayed on the website are subject to change without prior notice.
+        <h3>6. Limitation of Liability</h3>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, BLISSWHIP SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THE USE OF THE SITE.</p>
 
-Payments must be completed in full before orders are processed and shipped. We use secure third-party payment providers to handle transactions.</li>
-          <li>Intellectual Property:
+        <h3>7. Third-Party Links</h3>
+        <p>The Site may contain links to third-party websites. BlissWhip does not control, endorse, or assume responsibility for any third-party content, products, or services.</p>
 
-All content on this website, including logos, images, product descriptions, graphics, and text, is the property of PHUC THANH VIET NAM JSC and is protected by applicable intellectual property laws.
+        <h3>8. Termination</h3>
+        <p>We reserve the right to suspend, restrict, or terminate access to the Site at any time and without notice.</p>
 
-Unauthorized use, reproduction, or distribution of any content from this website is prohibited.</li>
-          <li>Limitation of Liability:
+        <h3>9. Changes to These Terms</h3>
+        <p>We may modify these Terms at any time. Updated versions will be posted on this page.</p>
 
-BLISSWHIP shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our products or website.
+        <h3>10. Governing Law</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of the State of California, United States.</p>
 
-Our total liability shall not exceed the amount paid by the customer for the purchased product.</li>
-          <li> Compliance with Laws:
-
-Customers are responsible for ensuring that the purchase and use of products comply with local laws and regulations.
-
-We reserve the right to restrict sales to certain regions or customers based on regulatory requirements.</li>
-          <li> Governing Law:
-
-These Terms and Conditions shall be governed by and interpreted in accordance with applicable commercial and consumer protection laws.
-</li>
-</b> </ul>
       </div>
-    </div>    
-  </div>
-</section>
+
 
 <footer>
   <p>© <span id="year"></span> BLISSWHIP</p>
@@ -575,3 +580,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 </body>
 </html>
+
+
+
+
